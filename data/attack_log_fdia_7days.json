@@ -1,0 +1,352 @@
+[
+  {
+    "start_sample": 1184,
+    "end_sample": 1213,
+    "target_bus": 54,
+    "corruption_level": 0.19243092088915756,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 2686,
+    "end_sample": 2693,
+    "target_bus": 54,
+    "corruption_level": 0.16756711043726558,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 2843,
+    "end_sample": 2865,
+    "target_bus": 110,
+    "corruption_level": 0.21793582927622146,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 4621,
+    "end_sample": 4627,
+    "target_bus": 77,
+    "corruption_level": 0.2444988419597476,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 5082,
+    "end_sample": 5107,
+    "target_bus": 10,
+    "corruption_level": 0.1310465401702431,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 5973,
+    "end_sample": 6001,
+    "target_bus": 25,
+    "corruption_level": 0.22028140337534607,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 6847,
+    "end_sample": 6871,
+    "target_bus": 59,
+    "corruption_level": 0.24118507698192856,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 8798,
+    "end_sample": 8808,
+    "target_bus": 10,
+    "corruption_level": 0.23057890669946726,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 9312,
+    "end_sample": 9317,
+    "target_bus": 100,
+    "corruption_level": 0.15997970468459335,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 12277,
+    "end_sample": 12289,
+    "target_bus": 77,
+    "corruption_level": 0.14846119389669865,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 13202,
+    "end_sample": 13205,
+    "target_bus": 92,
+    "corruption_level": 0.22106858449645406,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 13303,
+    "end_sample": 13332,
+    "target_bus": 59,
+    "corruption_level": 0.13795923924551787,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 14397,
+    "end_sample": 14400,
+    "target_bus": 100,
+    "corruption_level": 0.16252468679304316,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 16706,
+    "end_sample": 16723,
+    "target_bus": 59,
+    "corruption_level": 0.1406660328426888,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 17259,
+    "end_sample": 17276,
+    "target_bus": 10,
+    "corruption_level": 0.2368357742982653,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 18131,
+    "end_sample": 18143,
+    "target_bus": 49,
+    "corruption_level": 0.1234554954860385,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 20503,
+    "end_sample": 20526,
+    "target_bus": 49,
+    "corruption_level": 0.1026690388811014,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 21027,
+    "end_sample": 21043,
+    "target_bus": 59,
+    "corruption_level": 0.22564138607898326,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 21488,
+    "end_sample": 21512,
+    "target_bus": 54,
+    "corruption_level": 0.14587173693642685,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 25703,
+    "end_sample": 25728,
+    "target_bus": 54,
+    "corruption_level": 0.2220493313575344,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 25879,
+    "end_sample": 25899,
+    "target_bus": 110,
+    "corruption_level": 0.20460013405257715,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 26223,
+    "end_sample": 26236,
+    "target_bus": 59,
+    "corruption_level": 0.23554799157899703,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 26701,
+    "end_sample": 26719,
+    "target_bus": 92,
+    "corruption_level": 0.22125516483157642,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 26779,
+    "end_sample": 26803,
+    "target_bus": 100,
+    "corruption_level": 0.21139947257216696,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 27480,
+    "end_sample": 27502,
+    "target_bus": 10,
+    "corruption_level": 0.1077949147124094,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 27945,
+    "end_sample": 27973,
+    "target_bus": 10,
+    "corruption_level": 0.15544152268388386,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 30190,
+    "end_sample": 30199,
+    "target_bus": 59,
+    "corruption_level": 0.22942001715271773,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 30470,
+    "end_sample": 30494,
+    "target_bus": 110,
+    "corruption_level": 0.11960487851011807,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 31767,
+    "end_sample": 31793,
+    "target_bus": 92,
+    "corruption_level": 0.13681501167752005,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 34118,
+    "end_sample": 34124,
+    "target_bus": 77,
+    "corruption_level": 0.1309365220365568,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 34510,
+    "end_sample": 34526,
+    "target_bus": 25,
+    "corruption_level": 0.20651880137227985,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 35226,
+    "end_sample": 35231,
+    "target_bus": 25,
+    "corruption_level": 0.24055617178320987,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 37138,
+    "end_sample": 37146,
+    "target_bus": 92,
+    "corruption_level": 0.10227146559703247,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 37746,
+    "end_sample": 37757,
+    "target_bus": 100,
+    "corruption_level": 0.12411683718281002,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 38214,
+    "end_sample": 38230,
+    "target_bus": 25,
+    "corruption_level": 0.16065932300645258,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 39254,
+    "end_sample": 39266,
+    "target_bus": 59,
+    "corruption_level": 0.2104164862684697,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 39465,
+    "end_sample": 39488,
+    "target_bus": 92,
+    "corruption_level": 0.14224291662583258,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 41390,
+    "end_sample": 41410,
+    "target_bus": 100,
+    "corruption_level": 0.12988431857313906,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 42593,
+    "end_sample": 42615,
+    "target_bus": 80,
+    "corruption_level": 0.18475467050867567,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 42765,
+    "end_sample": 42780,
+    "target_bus": 77,
+    "corruption_level": 0.207782608654501,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 43102,
+    "end_sample": 43109,
+    "target_bus": 92,
+    "corruption_level": 0.18082781210048987,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 43629,
+    "end_sample": 43652,
+    "target_bus": 49,
+    "corruption_level": 0.24869298793057756,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 46990,
+    "end_sample": 46997,
+    "target_bus": 59,
+    "corruption_level": 0.1684158764853832,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 48400,
+    "end_sample": 48424,
+    "target_bus": 10,
+    "corruption_level": 0.10310729026604683,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 49896,
+    "end_sample": 49912,
+    "target_bus": 110,
+    "corruption_level": 0.18769137553128024,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 50878,
+    "end_sample": 50885,
+    "target_bus": 10,
+    "corruption_level": 0.14427008442224004,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 55209,
+    "end_sample": 55229,
+    "target_bus": 110,
+    "corruption_level": 0.20568542108967613,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 55260,
+    "end_sample": 55264,
+    "target_bus": 92,
+    "corruption_level": 0.22974648195270406,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 56552,
+    "end_sample": 56580,
+    "target_bus": 110,
+    "corruption_level": 0.11698525263678669,
+    "type": "FDIA"
+  },
+  {
+    "start_sample": 59899,
+    "end_sample": 59915,
+    "target_bus": 25,
+    "corruption_level": 0.23932498404033822,
+    "type": "FDIA"
+  }
+]

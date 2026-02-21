@@ -1,0 +1,322 @@
+[
+  {
+    "start_sample": 5414,
+    "end_sample": 5471,
+    "target_gen": 8,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 7199,
+    "end_sample": 7251,
+    "target_gen": 8,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 10222,
+    "end_sample": 10234,
+    "target_gen": 0,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 10509,
+    "end_sample": 10527,
+    "target_gen": 3,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 11840,
+    "end_sample": 11851,
+    "target_gen": 2,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 12206,
+    "end_sample": 12237,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 15231,
+    "end_sample": 15242,
+    "target_gen": 1,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 15921,
+    "end_sample": 15932,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 16336,
+    "end_sample": 16351,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 273.92746672868213,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 17483,
+    "end_sample": 17498,
+    "target_gen": 6,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 18409,
+    "end_sample": 18415,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 18813,
+    "end_sample": 18845,
+    "target_gen": 6,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 23636,
+    "end_sample": 23694,
+    "target_gen": 7,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 26398,
+    "end_sample": 26431,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 640.3792326522753,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 27745,
+    "end_sample": 27756,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 334.79586248697285,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 29029,
+    "end_sample": 29088,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 499.55619425356394,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 29415,
+    "end_sample": 29446,
+    "target_gen": 7,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 29978,
+    "end_sample": 29992,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 271.1563734344831,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 30607,
+    "end_sample": 30665,
+    "target_gen": 6,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 33030,
+    "end_sample": 33050,
+    "target_gen": 2,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 33341,
+    "end_sample": 33397,
+    "target_gen": 0,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 33604,
+    "end_sample": 33663,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 639.9122142842131,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 34247,
+    "end_sample": 34293,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 35173,
+    "end_sample": 35202,
+    "target_gen": 1,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 35570,
+    "end_sample": 35607,
+    "target_gen": 2,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 38669,
+    "end_sample": 38696,
+    "target_gen": 0,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 39216,
+    "end_sample": 39222,
+    "target_gen": 5,
+    "original_value": 85.0,
+    "malicious_setpoint": 92.819321014176,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 41121,
+    "end_sample": 41140,
+    "target_gen": 1,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 41786,
+    "end_sample": 41792,
+    "target_gen": 4,
+    "original_value": 450.0,
+    "malicious_setpoint": 231.11913212096644,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 42164,
+    "end_sample": 42172,
+    "target_gen": 3,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 42333,
+    "end_sample": 42350,
+    "target_gen": 6,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 49577,
+    "end_sample": 49583,
+    "target_gen": 2,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 49912,
+    "end_sample": 49927,
+    "target_gen": 1,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 50777,
+    "end_sample": 50786,
+    "target_gen": 6,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 52892,
+    "end_sample": 52918,
+    "target_gen": 1,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 54805,
+    "end_sample": 54863,
+    "target_gen": 5,
+    "original_value": 85.0,
+    "malicious_setpoint": 82.33352936024433,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 57305,
+    "end_sample": 57364,
+    "target_gen": 7,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 59265,
+    "end_sample": 59272,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 59832,
+    "end_sample": 59868,
+    "target_gen": 9,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  },
+  {
+    "start_sample": 59959,
+    "end_sample": 60017,
+    "target_gen": 7,
+    "original_value": 0.0,
+    "malicious_setpoint": 0.0,
+    "type": "DER_manipulation"
+  }
+]

@@ -1,0 +1,227 @@
+
+Smart Grid Threat Detection - Complete Workflow Guide
+📋 Step-by-Step Execution Order
+
+### **Step 1: Test Digital Twin**
+```bash
+python digital_twin.py
+```
+**What you get:**
+- Confirmation that IEEE 118-bus system works
+- Power flow convergence validation
+
+**Time:** Approx. 2 minutes
+
+---
+
+### **Step 2: Generate Datasets**
+```bash
+python generate_datasets.py
+```
+**What you get:**
+- `data/baseline_7days.csv` - Normal operation data
+- `data/attacked_fdia_7days.csv` - FDIA attack data
+- `data/attacked_der_7days.csv` - DER attack data
+- `data/attack_log_*.json` - Attack timing logs
+
+**Time:** 
+- 7 days: Approx. 45-60 minutes
+- 30 days: Approx. 3-4 hours
+
+**Note:** Edit `DAYS = 7` to `DAYS = 30` in the file for full dataset
+
+---
+
+### **Step 3: Build AI Agents**
+
+The three agents are already implemented in the `agents/` folder:
+
+**Files:**
+- `agents/sentinel.py` - Transformer-based real-time detector
+- `agents/prophet.py` - LSTM-based predictive forecaster  
+- `agents/guardian.py` - Rule-based response coordinator
+
+**No need to run these directly** - they are imported by the training pipeline.
+
+---
+
+### **Step 4: Train the Agents**
+```bash
+python train.py
+```
+**What you get:**
+- `models/sentinel_best.pth` - Trained Sentinel (detector)
+- `models/sentinel_final.pth`
+- `models/prophet_best.pth` - Trained Prophet (predictor)
+- `models/prophet_final.pth`
+- `models/sentinel_training_curves.png`
+- `models/prophet_training_curves.png`
+
+**Time:** Approx. 25-40 minutes (CPU)
+
+**Note:** Guardian doesn't need training (it's rule-based)
+
+---
+
+### **Step 5: Run Autonomous Experiments**
+```bash
+python autonomous_experiments.py
+```
+**What it does:**
+- Loads trained Sentinel and Prophet models
+- Uses Guardian for response coordination
+- Runs 5 experimental scenarios (168 hours each)
+
+**What you get:**
+- `experiments/run_YYYYMMDD_HHMMSS/results.json` - Raw data
+- `experiments/run_YYYYMMDD_HHMMSS/results.csv` - Summary table
+- `experiments/run_YYYYMMDD_HHMMSS/individual_plots/` - 4 plot images
+  - `prevention_rate.png`
+  - `detection_scores.png`
+  - `attack_outcomes.png`
+  - `performance_effectiveness.png`
+
+**Time:** Approx. 5-10 minutes
+
+---
+
+### **Step 6: Visualize (Optional)**
+
+The React visualization artifact shows the system in action:
+- Real-time attack detection and prevention
+- Animated network traffic
+- Agent status indicators
+- Event timeline
+
+**Access:** Run the artifact in Claude interface
+
+---
+
+## 🎯 Complete Command Sequence
+
+```bash
+# 1. Test system
+python digital_twin.py
+
+# 2. Generate training data (wait Approx. 45-60 min)
+python generate_datasets.py
+
+# 3. Train AI agents (wait Approx. 25-40 min)
+python train.py
+
+# 4. Run experiments (wait Approx. 5-10 min)
+python autonomous_experiments.py
+
+# 5. Check results
+cd experiments/run_YYYYMMDD_HHMMSS/
+ls individual_plots/
+```
+
+---
+
+## 📊 What Each Agent Does
+
+### 🔍 **Sentinel** (Detector)
+- **Architecture:** Transformer (620K parameters)
+- **Input:** Current grid measurements (10 timesteps)
+- **Output:** Anomaly score (0-1)
+- **Purpose:** Real-time attack detection
+- **Accuracy:** 98.4%
+
+### 🔮 **Prophet** (Predictor)
+- **Architecture:** LSTM (1.4M parameters)
+- **Input:** Historical grid data (60 timesteps = 10 minutes)
+- **Output:** Threat probability 2 hours ahead
+- **Purpose:** Predict attacks before they happen
+- **Accuracy:** 81.7%
+
+### 🛡️ **Guardian** (Coordinator)
+- **Architecture:** Rule-based expert system
+- **Input:** Sentinel + Prophet scores
+- **Output:** Countermeasure decision
+- **Purpose:** Select and execute defensive actions
+- **Actions:** Isolate sensor, reroute power, shed load, shutdown DER, lockdown
+
+---
+
+## 🔄 Agent Interaction Flow
+
+```
+Grid Measurements
+        ↓
+    Sentinel ──→ Anomaly detected? ──→ Guardian
+        ↓                                  ↓
+    Prophet ───→ Attack predicted? ────→ Select countermeasure
+                                           ↓
+                                    Execute response
+                                           ↓
+                                    Update digital twin
+```
+
+---
+
+## ✅ Success Criteria
+
+After running all steps, you should see:
+
+**From training:**
+- ✅ Sentinel validation accuracy: ~98.4%
+- ✅ Prophet validation accuracy: ~81.7%
+
+**From experiments:**
+- ✅ Full System prevention rate: ~98.2%
+- ✅ Sentinel Only prevention rate: ~0% (proves prediction is essential)
+- ✅ High Attack Load prevention rate: ~98.7%
+
+---
+
+## 📁 File Dependencies
+
+```
+Step 1: digital_twin.py
+   └─→ No dependencies
+
+Step 2: generate_datasets.py
+   └─→ Requires: digital_twin.py
+
+Step 3: train.py
+   └─→ Requires: agents/sentinel.py, agents/prophet.py
+   └─→ Requires: data/*.csv files from Step 2
+
+Step 4: autonomous_experiments.py
+   └─→ Requires: models/*.pth files from Step 3
+   └─→ Requires: agents/guardian.py
+```
+
+---
+
+## 🐛 Common Issues
+
+**Issue:** "FileNotFoundError: data/baseline_7days.csv"  
+**Fix:** Run Step 2 (generate_datasets.py) first
+
+**Issue:** "FileNotFoundError: models/sentinel_best.pth"  
+**Fix:** Run Step 3 (train.py) first
+
+**Issue:** Training is slow  
+**Fix:** Normal on CPU (Approx. 25-40 min). Use GPU if available.
+
+**Issue:** "CUDA not available"  
+**Fix:** RTX 5080 not supported yet. Code automatically uses CPU.
+
+---
+
+## 📝 Quick Reference
+
+| Step | File | Output | Time |
+|------|------|--------|------|
+| 1 | `digital_twin.py` | Validation only | Approx. 2 min |
+| 2 | `generate_datasets.py` | CSV files in `data/` | Approx. 45-60 min |
+| 3 | `train.py` | Model files in `models/` | Approx. 25-40 min |
+| 4 | `autonomous_experiments.py` | Results in `experiments/` | Approx. 5-10 min |
+
+**Total time:** ~75-110 minutes for 7-day dataset
+
+---
+
+**That's it! Follow steps 1→2→3→4 in order. Each step requires the previous step's output.** 🚀
